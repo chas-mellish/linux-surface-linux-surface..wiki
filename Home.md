@@ -1,0 +1,4 @@
+Welcome to the linux-surface-linux-surface. wiki!
+
+The link to the installation Github page
+https://github.com/linux-surface/linux-surface/wiki/Installation-and-Setup
